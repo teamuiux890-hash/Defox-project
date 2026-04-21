@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0a0f1a;
+  /* Deeper, more elite navy */
+  --color-accent: #c5a044;
+  /* Refined, muted gold */
+  --color-bg-warm: #ffffff;
+  /* Pure white for ultimate cleanliness */
+  --color-gold: #c5a044;
+
+  --shadow-luxury: 0 4px 30px rgba(0, 0, 0, 0.02);
+  --shadow-elite: 0 20px 80px -15px rgba(0, 0, 0, 0.08);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .luxury-shadow {
+    @apply shadow-luxury;
+  }
+
+  .elite-shadow {
+    @apply shadow-elite;
+  }
+
+  .glass-header {
+    @apply bg-white/90 backdrop-blur-xl border-b border-slate-50;
+  }
+
+  .section-container {
+    @apply max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20;
+  }
+}
+
+/* Custom button styles */
+.btn-primary {
+  @apply px-10 py-5 rounded-2xl bg-primary text-white font-bold text-xs uppercase tracking-[0.2em] transition-all hover:bg-primary/95 active:scale-95 shadow-xl shadow-primary/5;
+}
+
+.btn-outline {
+  @apply px-10 py-5 rounded-2xl border border-slate-100 text-primary font-bold text-xs uppercase tracking-[0.2em] transition-all hover:bg-slate-50 active:scale-95;
+}
+
+/* Form Styles */
+.input-field {
+  @apply w-full bg-slate-50/50 border border-slate-100/50 rounded-2xl px-6 py-5 focus:ring-1 focus:ring-accent outline-none font-medium transition-all text-sm;
+}
+
+/* Arabic RTL support */
+[dir="rtl"] .font-sans {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  /* Fallback or specific Arabic font */
+}
+
+/* Animation utilities */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
