@@ -7,17 +7,17 @@ import { Shield, Clock, Users, Zap, CheckCircle2 } from "lucide-react";
 const WhyChooseUs = () => {
     const reasons = [
         {
-            icon: <Shield size={32} className="text-[#4F46E5]" />,
+            icon: <Shield size={32} />,
             title: "Wide Ranging Properties",
             desc: "From cozy condos to luxury villas, we have something for every lifestyle and budget."
         },
         {
-            icon: <Users size={32} className="text-[#4F46E5]" />,
+            icon: <Users size={32} />,
             title: "Trusted Agents",
             desc: "Our team of professionals is dedicated to finding you the best deal in the market."
         },
         {
-            icon: <Clock size={32} className="text-[#4F46E5]" />,
+            icon: <Clock size={32} />,
             title: "Transparent Process",
             desc: "No hidden fees or surprises. We guide you through every step of the acquisition."
         }
@@ -68,7 +68,7 @@ const WhyChooseUs = () => {
                                     transition={{ delay: index * 0.1 }}
                                     className="flex gap-8 group"
                                 >
-                                    <div className="flex-shrink-0 w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center transition-all group-hover:bg-primary group-hover:text-white">
+                                    <div className="flex-shrink-0 w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-accent transition-all group-hover:bg-primary group-hover:text-white border border-slate-100 shadow-sm">
                                         {reason.icon}
                                     </div>
                                     <div>

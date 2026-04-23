@@ -51,13 +51,14 @@ const CorporateServices = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1 }}
-                            className="p-10 rounded-[2.5rem] bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-xl hover:shadow-slate-200 transition-all duration-500 group"
+                            whileHover={{ y: -10 }}
+                            className="p-10 rounded-[2.5rem] bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/50 transition-all duration-500 group"
                         >
-                            <div className="w-16 h-16 rounded-2xl bg-white border border-slate-100 text-primary flex items-center justify-center mb-8 transition-transform group-hover:scale-110 shadow-sm">
+                            <div className="w-16 h-16 rounded-2xl bg-white border border-slate-100 text-accent flex items-center justify-center mb-8 transition-transform group-hover:scale-110 shadow-sm group-hover:bg-primary group-hover:text-white group-hover:border-primary">
                                 {service.icon}
                             </div>
-                            <h4 className="text-xl font-bold mb-4 text-primary">{service.title}</h4>
-                            <p className="text-slate-500 text-sm leading-relaxed">{service.desc}</p>
+                            <h4 className="text-xl font-bold mb-4 text-primary group-hover:text-accent transition-colors">{service.title}</h4>
+                            <p className="text-slate-500 text-sm leading-relaxed group-hover:text-slate-600 transition-colors">{service.desc}</p>
                         </motion.div>
                     ))}
                 </div>

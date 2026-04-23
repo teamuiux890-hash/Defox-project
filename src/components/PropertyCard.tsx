@@ -27,8 +27,8 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ title, price, location, bed
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute top-4 left-4">
-                    <span className="px-4 py-1.5 rounded-full bg-[#4F46E5] text-white text-[10px] font-bold uppercase tracking-widest">
-                        For Sale
+                    <span className="px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-md text-primary text-[9px] font-bold uppercase tracking-widest shadow-sm">
+                        Signature Edition
                     </span>
                 </div>
                 <button className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-primary hover:text-red-500 transition-colors shadow-sm">
@@ -40,7 +40,7 @@ const PropertyCard: React.FC<PropertyCardProps> = ({ title, price, location, bed
                 <div className="flex justify-between items-start mb-2">
                     <h3 className="text-xl font-bold text-primary group-hover:text-accent transition-colors">{title}</h3>
                 </div>
-                <p className="text-sm text-text-muted mb-6 flex items-center gap-2">
+                <p className="text-sm text-slate-400 mb-6 flex items-center gap-2 font-medium">
                     <MapPin size={14} className="text-accent" /> {location}
                 </p>
 

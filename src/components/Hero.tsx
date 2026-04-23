@@ -38,7 +38,7 @@ const Hero = ({ onSearch }: { onSearch: (filters: any) => void }) => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-[1.1] tracking-tight">
+                        <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-[1.1] tracking-tight drop-shadow-sm">
                             {language === "ar" ? "ابحث عن منزل" : "Find Your Place"} <br />
                             <span className="text-accent">
                                 {language === "ar" ? "المستقبل." : "Of Future."}
@@ -116,12 +116,12 @@ const Hero = ({ onSearch }: { onSearch: (filters: any) => void }) => {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.6 }}
-                        className="flex items-center gap-10 mt-12 text-[10px] font-bold uppercase tracking-[0.2em] text-white/20"
+                        className="flex items-center gap-10 mt-12 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40"
                     >
                         <span>5,000+ Properties</span>
-                        <span className="w-1 h-1 rounded-full bg-white/20"></span>
+                        <span className="w-1 h-1 rounded-full bg-accent/40"></span>
                         <span>12 Markets</span>
-                        <span className="w-1 h-1 rounded-full bg-white/20"></span>
+                        <span className="w-1 h-1 rounded-full bg-accent/40"></span>
                         <span>$4.2B+ Volume</span>
                     </motion.div>
                 </div>
